@@ -1,0 +1,16 @@
+{
+  "raw_dir": "data/raw",
+  "started_at": "2026-06-23T22:10:33",
+  "ingestion_rows": {
+    "listings": 35036,
+    "listings_summary": 35036,
+    "calendar": 12788141,
+    "reviews": 1003299,
+    "reviews_summary": 1003299,
+    "neighbourhoods": 230
+  },
+  "cleaning_output_rows": 35036,
+  "master_table_cols": 104,
+  "completed_at": "2026-06-23T22:11:42",
+  "elapsed_seconds": 69.6
+}

@@ -1,0 +1,20 @@
+version: "3.9"
+
+services:
+  pipeline:
+    build: .
+    container_name: airbnb_pipeline
+
+    # Mount your local data and reports folders INTO the container
+    # Left side = your actual folder on your PC
+    # Right side = where it appears inside the container
+    # This way:
+    #   - Container reads your raw CSV files from data/raw
+    #   - Container writes outputs back to your data/processed and reports folders
+    volumes:
+      - ./data:/app/data
+      - ./reports:/app/reports
+
+    # Environment variable so pipeline knows it's running in Docker
+    environment:
+      - RUNNING_IN_DOCKER=true
